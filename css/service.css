@@ -228,7 +228,6 @@ media max478
   .mobile-nav {
     display: none;
   }
-
   .pc-nav {
     display: block;
     margin-right: 15px;
@@ -250,7 +249,6 @@ media max478
     color: #fff;
     transition-property: background 0.3s ease;
   }
-
   /*---------------------------------
   footer
   ---------------------------------*/
@@ -262,7 +260,6 @@ media max478
   .content-width {
     width: 90%;
   }
-
   /*---------------------------------
   header
   ---------------------------------*/
@@ -270,24 +267,20 @@ media max478
     display: flex;
     font-size: 1rem;
   }
-
   .main-logo {
     width: 40px;
   }
-
   .pc-nav-text {
     font-size: 1.2em;
     padding: 5px 16px;
     margin: 3px;
   }
-
   .header-nav {
     width: 90%;
     display: flex;
     margin: 0 auto;
     justify-content: space-between;
   }
-
   /*---------------------------------
   footer
   ---------------------------------*/
@@ -409,11 +402,9 @@ media max478
     font-size: 3rem;
     margin-bottom: 20px;
   }
-
   h3 {
     font-size: 1.2rem;
   }
-
   p {
     font-size: 0.8rem;
   }
@@ -425,11 +416,9 @@ media min640
   .content-title {
     font-size: 5.5rem;
   }
-
   p {
     line-height: 1.7;
   }
-
   .name,
 .content-item,
 .service-wrap,
@@ -438,7 +427,6 @@ media min640
 .profile {
     margin-left: 30%;
   }
-
   /*---------------------------------
   service
   ---------------------------------*/
@@ -457,23 +445,18 @@ media min640
   main {
     margin: 0 auto;
   }
-
   .content-title {
     font-size: 6rem;
   }
-
   h3 {
     font-size: 1.6rem;
   }
-
   p {
     font-size: 1.1rem;
   }
-
   .mb {
     margin-bottom: 200px;
   }
-
   /*---------------------------------
   text
   ---------------------------------*/
@@ -485,7 +468,6 @@ media min640
 .profile {
     margin-left: 40%;
   }
-
   /*---------------------------------
   service
   ---------------------------------*/
@@ -673,12 +655,20 @@ service
   margin-bottom: 40px;
 }
 
+.no-gap .item-text {
+  margin-bottom: 0;
+}
+
 .service-wrap {
   display: flex;
 }
 .service-wrap .item-text {
-  width: 150px;
+  width: 300px;
   margin-right: 30px;
+}
+
+.no-gap .item-text {
+  margin-bottom: 0;
 }
 
 /*---------------------------------
